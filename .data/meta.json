@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-22T02:11:32.680Z",
-  "updatedAtMs": 1797905492680,
-  "deviceId": "device_1797905492704_2jodg3twe",
+  "updatedAt": "2026-12-22T02:14:08.834Z",
+  "updatedAtMs": 1797905648834,
+  "deviceId": "device_1797905258139_7vq4hfqoy",
   "provider": "github",
   "domains": [
     "records",
@@ -10,24 +10,22 @@
     "conversations"
   ],
   "lastUploadedDomains": [
-    "records",
-    "settings",
-    "conversations"
+    "records"
   ],
   "domainStates": {
     "records": {
-      "updatedAt": "2026-12-22T02:11:32.680Z",
-      "updatedAtMs": 1797905492680,
-      "deviceId": "device_1797905492704_2jodg3twe"
+      "updatedAt": "2026-12-22T02:14:08.834Z",
+      "updatedAtMs": 1797905648834,
+      "deviceId": "device_1797905258139_7vq4hfqoy"
     },
     "settings": {
-      "updatedAt": "2026-12-22T02:11:32.680Z",
       "updatedAtMs": 1797905492680,
+      "updatedAt": "2026-12-22T02:11:32.680Z",
       "deviceId": "device_1797905492704_2jodg3twe"
     },
     "conversations": {
-      "updatedAt": "2026-12-22T02:11:32.680Z",
       "updatedAtMs": 1797905492680,
+      "updatedAt": "2026-12-22T02:11:32.680Z",
       "deviceId": "device_1797905492704_2jodg3twe"
     }
   },
